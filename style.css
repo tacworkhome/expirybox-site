@@ -212,3 +212,11 @@ footer .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 12
 footer p { margin: 0 0 8px; }
 
 a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+
+/* Long text pages such as the privacy policy */
+main.doc { max-width: 720px; margin: 0 auto; padding: 8px 0 40px; }
+main.doc h1 { font-size: 2rem; margin: 24px 0 12px; }
+main.doc h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+main.doc p, main.doc li { line-height: 1.7; color: var(--text); }
+main.doc ul { padding-left: 1.25rem; }
+main.doc .meta { color: var(--text-2); }
