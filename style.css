@@ -127,6 +127,14 @@ header.top {
 .badge small { font-size: 12px; }
 .badge strong { font-size: 17px; color: var(--text); }
 
+.badge.live {
+  border-style: solid;
+  border-color: var(--accent, #4dcfca);
+  text-decoration: none;
+}
+.badge.live:hover { background: var(--accent-soft, #e6f8f7); }
+.soon code { font-size: 12px; word-break: break-all; }
+
 .soon {
   margin: 12px 0 0;
   font-size: 14px;
